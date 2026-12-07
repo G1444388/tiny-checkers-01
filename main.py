@@ -1,7 +1,7 @@
 import json as J,os,sys
 from urllib.request import urlopen as U,Request as Q
 E=os.environ.get("MAKEFUN_ENV_URL") or sys.exit()
-V=130;B=18000;M=100000
+V=130;B=19000;M=100000
 S=[-1]*128;T=[-1]*128
 for q in range(32):
  r=q>>2;f=(q&3)*2+(r&1)
